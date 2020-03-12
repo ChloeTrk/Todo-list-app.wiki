@@ -16,35 +16,42 @@ L'application utilise l'architecture MVC qui est composé de trois types de modu
 - Styles pour l'application.
 
 ### model.js
-- Class Model: Créera une nouvelle instance Model
-- Méthode create: Nouveau modèle Todo
-- Méthode read: Trouve et retourne un des Modèles dans le stockage
-- Méthode update:	Mets à jour le Modèle ID /Data
-- Méthode remove:	Supprime le Modèle du localStorage
-- Méthode removeAll: Supprime tous les modèles du localStorage
-- Méthode getCount: Comptabilise tous les todo
+- **Class Model**: Créera une nouvelle instance Model
+- **Méthode create**: Nouveau modèle Todo
+- **Méthode read**: Trouve et retourne un des Modèles dans le stockage
+- **Méthode update**:	Mets à jour le Modèle ID /Data
+- **Méthode remove**:	Supprime le Modèle du localStorage
+- **Méthode removeAll**: Supprime tous les modèles du localStorage
+- **Méthode getCount**: Comptabilise tous les todo
 ### view.js
-- Class View: Nouvelle instance View
-- Méthode _removeItem: Supprime le todo
-- Méthode _clearCompletedButton: Visibilité bouton Clear Completed
-- Méthode _setFilter: Filtre l'état Active ou completed
-- Méthode _elementComplete: État du todo complétè = rayé ou non
-- Méthode _editItem: Affichage lors de l'édition d'un item + class "editing"
-- Méthode _editItemDone: Affichage normal après édition + cxl class "editing"
-- Méthode _itemId: Id de l'item
-- Méthode bind: Va lier différents *événements définis dans le Controller
-Evenements: newTodo removeCompleted toggleAll itemEdit itemRemove itemToggle itemEditDone itemEditCancel
-- Méthode render:	Va retourner différentes *fonctions
-showEntries: Qui montrera toutes les entrées
-updateElementCount: Qui mettra à jour le nombre d'entrée
-clearCompletedButton: Qui affichera ou non le bouton clear Completed
-contentBlockVisibility: Qui affichera ou non le footer avec les boutons
-toggleAll: Qui basculera sur un affichage sélectionné tous les todos
-setFilter: Qui filtrera l'affichage des items
-clearNewTodo: Qui effacera nouvelles entrées
-elementComplete: Qui affichera un item completé
-editItem: Qui montrera un item qui est édité
-editItemDone: Qui montrera un item qui a été édité
+- **Class View**: Nouvelle instance View
+- **Méthode _removeItem**: Supprime le todo
+- **Méthode _clearCompletedButton**: Visibilité bouton Clear Completed
+- **Méthode _setFilter**: Filtre l'état Active ou completed
+- **Méthode _elementComplete**: État du todo complété = rayé ou non
+- **Méthode _editItem**: Affichage lors de l'édition d'un item + class "editing"
+- **Méthode _editItemDone**: Affichage normal après édition + cxl class "editing"
+- **Méthode _itemId**: Id de l'item
+- **Méthode bind**: Va lier différents événements définis dans le Controller  
+_newTodo  _
+_removeCompleted  _
+_toggleAll  _
+_itemEdit  _
+_itemRemove  _
+_itemToggle  _
+_itemEditDone  _
+_itemEditCancel_
+- **Méthode render**: Va retourner différentes fonctions  
+_showEntries_: Qui montrera toutes les entrées  
+updateElementCount: Qui mettra à jour le nombre d'entrée  
+clearCompletedButton: Qui affichera ou non le bouton clear Completed  
+contentBlockVisibility: Qui affichera ou non le footer avec les boutons  
+toggleAll: Qui basculera sur un affichage sélectionné tous les todos  
+setFilter: Qui filtrera l'affichage des items  
+clearNewTodo: Qui effacera nouvelles entrées  
+elementComplete: Qui affichera un item completé  
+editItem: Qui montrera un item qui est édité  
+editItemDone: Qui montrera un item qui a été édité  
 ### controller.js
 - Class Controller:instancie le Controller
 - Méthode setView: Charge et initialise la Vue
