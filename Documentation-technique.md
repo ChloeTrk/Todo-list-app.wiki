@@ -1,0 +1,3 @@
+Pour commencer il faut télécharger le projet initial sur ce lien. Une fois récupéré vous devrez lancer la commande NPM Install afin d'installer les dépendances nécessaires à l'application, elles sont listées dans le fichier package.json.
+
+Techniquement l'application utilise une architecture MVC : Modèle Vue Contrôleur et une programmation orientée objet. On parle concernant le MVC, de Design pattern ou encore patron de conception. L'idée principale est de découper l’application en trois parties interconnectées :
