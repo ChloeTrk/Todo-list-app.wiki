@@ -1,15 +1,15 @@
 # Welcome to the Todo-list-app wiki!
 
 L'application permet de: 
-* Créer et ajouter de nouvelles tâches,
+* Créer et ajouter de nouvelles tâches en tapant le titre dans l'input
 * Modifier les tâches existantes en double cliquant dessus
-* Supprimer définitivement des tâches via la flèche à droite de chaque item
-* La checkbox à gauche de l'item permet de changer le status en complété: la tache est alors barrée
-* A gauche de l'input qui nous sert à ajouter de nouvelles tâches, il y a une checkbox qui en cliquant dessus va basculer toutes les du status actif au status complété
+* Supprimer définitivement des tâches via la croix à droite de chaque item
+* La checkbox à gauche de chaque tâche permet de changer le status de la tâche: De active à complété la tache est alors barrée et de complété à active elle n'est plus barrée.
+* Cachée à gauche de l'input qui nous sert à ajouter de nouvelles tâches, il y a une checkbox. En cliquant dessus toutes les tâches vont basculer au status complété. Si toutes les tâches sont complétées, elles sont basculée en active.
 Dans le footer:
-* "Active" montre uniquement les tâches actives
-* "Completed" montre les tâches complétées
-* "All" montre toutes les tâches, quelles aient un status actif ou complété
-* Le bouton Clear apparait lorsqu'une tâche à le status complété. En cliquant dessus, on supprime le ou les tâches qui ont le status complété.
-* Il y a un compteur de tâches qui comptabilise les tâches actives
+* En cliquant sur "Active":  seules les tâches actives sont affichées
+* En cliquant sur "Completed": seules les tâches complétées sont affichées
+* En cliquant sur "All": toutes les tâches sont affichées, quelles aient un status actif ou complété
+* "Clear completed" apparait lorsqu'au moins une tâche à le status complété. En cliquant dessus, on supprime le ou les tâches qui ont le status complété.
+* En bas à gauche il y a un compteur qui indique le nombre de tâche qu'il reste à compléter
 
