@@ -12,4 +12,3 @@ L'application permet de:
 * "Clear completed" apparait lorsqu'au moins une tâche a le status complété. En cliquant dessus, on supprime la ou les tâches qui ont le status complété.
 * En bas à gauche du footer, il y a un compteur qui indique le nombre de tâche qu'il reste à compléter
 
-![](https://ibb.co/LYXTR7F)
