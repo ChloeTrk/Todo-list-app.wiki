@@ -1,6 +1,6 @@
 # Documentation technique
 
-L'application utilise l'architecture MVC qui est composé de trois types de modules avec des responsabilités différentes: 
+L'application utilise l'architecture MVC qui est composée de trois types de modules avec des responsabilités différentes: 
 
 * Le Modèle (Model): contient les données de l'application, celles entrées par l'utilisateur et peux les manipuler. Il communique seulement avec le contrôleur. Il gère la création, lecture, mise à jour et la suppression des données.
 
@@ -16,23 +16,23 @@ L'application utilise l'architecture MVC qui est composé de trois types de modu
 - Styles pour l'application.
 
 ### model.js
-- **Class Model**: Créera une nouvelle instance Model
-- **Méthode create**: Nouveau modèle Todo
-- **Méthode read**: Trouve et retourne un des Modèles dans le stockage
-- **Méthode update**:	Mets à jour le Modèle ID /Data
-- **Méthode remove**:	Supprime le Modèle du localStorage
-- **Méthode removeAll**: Supprime tous les modèles du localStorage
-- **Méthode getCount**: Comptabilise tous les todo
+- **Class Model**: pour créer une nouvelle instance Model
+- **Méthode create**: nouveau modèle de tâche (todo)
+- **Méthode read**: trouve un modèle dans le storage et le retourne
+- **Méthode update**: mets à jour le Modèle
+- **Méthode remove**: supprime le Modèle du storage
+- **Méthode removeAll**: supprime tous les modèles du storage
+- **Méthode getCount**: compte toutes les tâches (todo)
 ### view.js
-- **Class View**: Nouvelle instance View
-- **Méthode _removeItem**: Supprime le todo
-- **Méthode _clearCompletedButton**: Visibilité bouton Clear Completed
-- **Méthode _setFilter**: Filtre l'état Active ou completed
-- **Méthode _elementComplete**: État du todo complété = rayé ou non
-- **Méthode _editItem**: Affichage lors de l'édition d'un item + class "editing"
-- **Méthode _editItemDone**: Affichage normal après édition + cxl class "editing"
-- **Méthode _itemId**: Id de l'item
-- **Méthode bind**: Va lier différents événements définis dans le Controller  
+- **Class View**: pour créer une nouvelle instance View
+- **Méthode _removeItem**: supprime une tâche (todo)
+- **Méthode _clearCompletedButton**: visibilité du bouton "clear completed"
+- **Méthode _setFilter**: filtre l'état en "active" ou "completed"
+- **Méthode _elementComplete**: État de la tâche (todo) soit complété ou active
+- **Méthode _editItem**: affichage lors de l'édition d'une tâche (todo)
+- **Méthode _editItemDone**: affichage après édition
+- **Méthode _itemId**: Id de la tâche (todo)
+- **Méthode bind**: lie les différents événements du Controller  
 _newTodo  
 removeCompleted  
 toggleAll  
@@ -41,55 +41,55 @@ itemRemove
 itemToggle  
 itemEditDone  
 itemEditCancel_
-- **Méthode render**: Va retourner différentes fonctions  
-_showEntries_: Qui montrera toutes les entrées  
-_updateElementCount_: Qui mettra à jour le nombre d'entrée  
-_clearCompletedButton_: Qui affichera ou non le bouton clear Completed  
-_contentBlockVisibility_: Qui affichera ou non le footer avec les boutons  
-_toggleAll_: Qui basculera sur un affichage sélectionné tous les todos  
-_setFilter_: Qui filtrera l'affichage des items  
-_clearNewTodo_: Qui effacera nouvelles entrées  
-_elementComplete_: Qui affichera un item completé  
-_editItem_: Qui montrera un item qui est édité  
-_editItemDone_: Qui montrera un item qui a été édité  
+- **Méthode render**: retourner plusieurs fonctions  
+_showEntries_: montre toutes les entrées  
+_updateElementCount_: met à jour le nombre de tâches  
+_clearCompletedButton_: affiche ou non le bouton clear Completed  
+_contentBlockVisibility_: affiche ou non le footer avec les boutons  
+_toggleAll_: sélectionne toutes les tâches (todos)  
+_setFilter_: filtre l'affichage des tâches (todos) 
+_clearNewTodo_: efface les nouvelles tâches  
+_elementComplete_: affiche une tâche complété  
+_editItem_: montre une tâche qui est modifié 
+_editItemDone_: montrera une tâche qui a été modifiée  
 ### controller.js
-- **Class Controller**:instancie le Controller
-- **Méthode setView**: Charge et initialise la Vue
-- **Méthode showAll**: Montre tous les items
-- **Méthode showActive**: Montre les items Actifs
-- **Méthode showCompleted**: Montre les items complétés = rayé
-- **Méthode addItem**: Créer un Nouvel item
-- **Méthode editItem**: Édition d'un item
-- **Méthode editItemSave**: Enregistrement Item après édition
-- **Méthode editItemCancel**: Édition item : annulé
-- **Méthode removeItem**: Supprime un item
-- **Méthode removeCompletedItems**: Supprime items Complétés
-- **Méthode toggleComplete**: Bascule sur item complétés ou non Checkbox
-- **Méthode toggleAll**: Bascule tous les items Sélectionnés ou non
-- **Méthode _updateCount**: MAJ du nombre d'items du localStorage
-- **Méthode _filter**: filtre item dans localStorage actif /complété
+- **Class Controller**: pour créer une instance de Controller
+- **Méthode setView**: charge la Vue
+- **Méthode showAll**: montre toutes les tpaches
+- **Méthode showActive**: montre les tâches actives
+- **Méthode showCompleted**: montre les tâches complétées
+- **Méthode addItem**: créer une nouvelle tâche
+- **Méthode editItem**: modifier une tâche
+- **Méthode editItemSave**: enregistrer une tâche après édition
+- **Méthode editItemCancel**: annulation de modification d'une tâche
+- **Méthode removeItem**: supprime une tâche
+- **Méthode removeCompletedItems**: supprime les tâches complétées
+- **Méthode toggleComplete**: bascule sur les tâches complétés ou non
+- **Méthode toggleAll**: bascule toutes les tâches sélectionnées ou non
+- **Méthode _updateCount**: mise à jour du nombre de tâches dans le storage
+- **Méthode _filter**: filtre les tâches dans le storage soit actives /complétées
 ### app.js
-- inhitialise l'application et instances les objets
-- **Class Todo**: Initialise le programme et instancie les Objets nécessaires
-- **function setView()**: Changement de la Vue : chargement page + nouvelle URL
+- initialise l'application et instancie les objets
+- **Class Todo**: initialisation du programme et instanciation des objets nécessaires
+- **function setView()**: correspond au chargement de la page/vue
 ### helper.js 
-- méthode et fonction utilitaires pour interagir avec le DOM (alternative à JQuery)
-- **function qs()**: querySelector - Cible le premier élément html donné en paramètre sous forme de sélecteur CSS
-- **function qsa()**: querySelectorAll - Ciblera tous les éléments du DOM ayant le sélecteur CSS passé en paramètre
-- **function: $on()** - Ajoutera un écouteur d'évènement
-- **function: $delegate()** - Permet de poser des écouteurs d'événement non pas sur l'élément HTML ciblé, mais sur l'un de ses ancêtres dans le DOM.
-- **function: $parent** - Récupérera l’élément html parent d'un enfant du DOM
+- méthode et fonction utiles pour interagir avec le DOM (alternative à JQuery)
+- **function qs()**: querySelector - cible le premier élément html donné en paramètre sous forme de sélecteur CSS
+- **function qsa()**: querySelectorAll - cible tous les éléments du DOM ayant le sélecteur CSS passé en paramètre
+- **function: $on()** - ajoutera un écouteur d'évènement
+- **function: $delegate()** - pose des écouteurs d'événement non pas sur un ancêtre de l'élément HTML ciblé dans le DOM.
+- **function: $parent** - récupère l’élément html parent d'un enfant du DOM
 ### store.js
-- gère les données et le stockage dans le Local Storage
-- **Class Store**: instancie Store
-- **Méthode find**: Permet de trouver un item dans le localStorage
-- **Méthode findAll**: Permet de trouver tous les items dans le localStorage
-- **Méthode save**: Permet d'enregistrer un nouvel item dans le localStorage
-- **Méthode remove**: Supprime un item du localStorage
-- **Méthode drop**: Permet la remise à zéro des données dans le localStorage
+- gère les données et le stockage dans le storage
+- **Class Store**: pour instancier Store
+- **Méthode find**: trouver une tâche dans le storage
+- **Méthode findAll**: trouver toutes les tâches dans storage
+- **Méthode save**: enregistrer une nouvelle tâche dans le storage
+- **Méthode remove**: supprime une tâche du storage
+- **Méthode drop**: remise à zéro des données dans le storage
 ### template.js
 - le HTML d'une tâche todo
-- **Class Template**: Défini le template par défaut d'un todo
-- **Méthode show**: Insère dans le template les données du todo
-- **Méthode itemCounter**: Comptera les nouveaux item : todo
-- **Méthode clearCompletedButton**: Affichera le bouton clear completed si + de 0 todo completed
+- **Class Template**: le template par défaut d'une tâche (todo)
+- **Méthode show**: insère les donnée de la tâche dans le template
+- **Méthode itemCounter**: compte les nouvelles tâches (todo)
+- **Méthode clearCompletedButton**: affiche le bouton clear completed si il y a au moins une tâche complétée
