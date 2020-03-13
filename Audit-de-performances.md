@@ -1,0 +1,5 @@
+Audit de performance
+
+Après l’analyse des performances de l’application Todolist-app on remarque un résultat général excellent (99/100). Les temps de chargement, index de vitesse sont tous égaux à 2,0s ce qui est un très bon résultat de performance. Le First Input Delay (FIT) est aussi très bon, car il est bien en dessous des 100ms (20ms).
+
+En revanche, on remarque un résultat général bas (40/100) en ce qui concerne le chargement et les performances de l’application Todolistme. Le temp de chargement du DOM est bon (2,1s) mais le temps de chargement de rendu du plus grand élément visible est de 2,8s et peut être amélioré. La vitesse d’affichage du visuel pendant le chargement est de plus de 6,7s qui est un résultat assez lent. Le résultat est aussi très lent au niveau du temps que la page met pour être un peu interactive ainsi que lorsqu’elle devient complètement interactive (12,7s et 13,9s). De plus, le First Input Delay (FIT) est bien au dessus des 100ms (840ms). Ces résultats doivent être améliorer.
